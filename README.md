@@ -1,6 +1,6 @@
 # retro-chess
 
-Faithful recreations of the earliest chess programmes, 1948 to 1971, as
+Faithful recreations of the earliest chess programs, 1948 to 1971, as
 UCI engines, plus three later experiments that belong with them in spirit.
 Each engine is one C file written from the original paper or thesis, built
 as a single static Windows or Linux executable with no dependencies.
